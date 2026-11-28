@@ -116,6 +116,7 @@ Don't see your own or favorite project? check [CONTRIBUTING](CONTRIBUTING.md) fo
 
 * [fawry-api/fawry](https://github.com/fawry-api/fawry) - A plug-and-play library to interface with Fawry's payment gateway API (charge, refund, payment status, service callback v2) - (مكتبة بسيطة للتواصل مع شبكة خدمات الدفع الإلكتروني فوري (دفع٬ استرجاع٬ حالة الدفع٬ رد السيرفر
 * [Decentralized-Internet](https://github.com/Lonero-Team/Decentralized-Internet) - A SDK/library for decentralized web and distributing computing projects
+* [web-bluetooth-escpos-arabic](https://github.com/dogethertech-official/web-bluetooth-escpos-arabic) - Zero-dependency Web Bluetooth ESC/POS thermal printer driver with 1-bit Arabic RTL rasterization and Egypt ETA e-Receipt deterministic SHA-256 UUID helper (MIT).
 
 ### Visualizations
 
