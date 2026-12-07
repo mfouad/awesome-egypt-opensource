@@ -116,6 +116,9 @@ Don't see your own or favorite project? check [CONTRIBUTING](CONTRIBUTING.md) fo
 
 * [fawry-api/fawry](https://github.com/fawry-api/fawry) - A plug-and-play library to interface with Fawry's payment gateway API (charge, refund, payment status, service callback v2) - (مكتبة بسيطة للتواصل مع شبكة خدمات الدفع الإلكتروني فوري (دفع٬ استرجاع٬ حالة الدفع٬ رد السيرفر
 * [Decentralized-Internet](https://github.com/Lonero-Team/Decentralized-Internet) - A SDK/library for decentralized web and distributing computing projects
+* [dogethertech-official/egypt-eta-ereceipt-hasher](https://github.com/dogethertech-official/egypt-eta-ereceipt-hasher) - Zero-dependency MIT canonical JSON serializer, deterministic SHA-256 UUID generator, and header validator for Egypt ETA e-Receipt (Law 206/2020) in offline-first POS & ERP systems.
+* [dogethertech-official/zatca-phase2-tlv-validator](https://github.com/dogethertech-official/zatca-phase2-tlv-validator) - Zero-dependency MIT encoder, decoder, and schema validator for Saudi ZATCA Phase 1 & Phase 2 (FATOORA) TLV QR codes (Tags 1-9).
+* [dogethertech-official/web-bluetooth-escpos-arabic](https://github.com/dogethertech-official/web-bluetooth-escpos-arabic) - Zero-dependency MIT Web Bluetooth ESC/POS thermal receipt printer driver with 1-bit Arabic RTL canvas rasterization and Egypt ETA e-Receipt UUID helper.
 
 ### Visualizations
 
