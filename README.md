@@ -62,6 +62,7 @@ Don't see your own or favorite project? check [CONTRIBUTING](CONTRIBUTING.md) fo
 ### Developer Tools
 
 * [LiveCodes](https://github.com/live-codes/livecodes) - A feature-rich, open-source, client-side code playground for React, Vue, Svelte, Solid, Typescript, Python, Go, Ruby, PHP and 90+ languages/frameworks.
+* [laravel-egypt-validation](https://github.com/Omar-AAyman/laravel-egypt-validation) - Laravel validation rules for Egyptian national IDs (birth date, governorate, gender), mobile and landline numbers, IBANs, tax numbers and postal codes, with Arabic and English messages.
 
 ### Devops
 
