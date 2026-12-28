@@ -116,6 +116,7 @@ Don't see your own or favorite project? check [CONTRIBUTING](CONTRIBUTING.md) fo
 
 * [fawry-api/fawry](https://github.com/fawry-api/fawry) - A plug-and-play library to interface with Fawry's payment gateway API (charge, refund, payment status, service callback v2) - (مكتبة بسيطة للتواصل مع شبكة خدمات الدفع الإلكتروني فوري (دفع٬ استرجاع٬ حالة الدفع٬ رد السيرفر
 * [Decentralized-Internet](https://github.com/Lonero-Team/Decentralized-Internet) - A SDK/library for decentralized web and distributing computing projects
+* [mohmad-dev/egypt-id-js](https://github.com/mohmad-dev/egypt-id-js) - Zero-dependency TypeScript parser and validator for 14-digit Egyptian National IDs (birth date, governorate, gender, age), published on npm as @mohmad-dev/egypt-id-js.
 
 ### Visualizations
 
